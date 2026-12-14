@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3ec">
+  <meta name="description" content="Plan a week of dinners, save meal ideas, and shuffle a fresh menu.">
+  <title>Supper Club — your week, sorted</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=1">
+  <script src="app.js?v=1" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Supper Club home"><span class="brand-mark" aria-hidden="true">✳</span> supper club</a>
+    <span class="save-status" id="save-status" role="status">Saved in this browser</span>
+  </header>
+  <main id="top">
+    <section class="intro">
+      <div class="intro-copy">
+        <p class="eyebrow">A little less “what’s for dinner?”</p>
+        <h1>Your week,<br><em>well seasoned.</em></h1>
+        <p class="intro-text">Map out the dinners, sides, and little extras that make the table feel complete. Then let the week take shape.</p>
+      </div>
+      <div class="hero-note" aria-hidden="true"><span>7</span><small>nights<br>of possibility</small><i>✳</i></div>
+    </section>
+
+    <section class="planner" aria-labelledby="week-title">
+      <div class="week-heading">
+        <div>
+          <p class="eyebrow">The dinner plan</p>
+          <h2 id="week-title">This week</h2>
+          <p class="date-range" id="date-range"></p>
+        </div>
+        <div class="week-actions">
+          <div class="week-nav" aria-label="Choose week">
+            <button class="icon-button" id="prev-week" type="button" aria-label="Previous week">←</button>
+            <button class="today-button" id="this-week" type="button">This week</button>
+            <button class="icon-button" id="next-week" type="button" aria-label="Next week">→</button>
+          </div>
+          <button class="shuffle-button" id="shuffle-week" type="button"><span aria-hidden="true">⤨</span> Shuffle next week</button>
+        </div>
+      </div>
+      <div class="days-grid" id="days-grid"></div>
+    </section>
+
+    <section class="ideas-section" aria-labelledby="ideas-title">
+      <div class="ideas-heading">
+        <div><p class="eyebrow">Your personal recipe box</p><h2 id="ideas-title">Meal ideas <span class="count" id="idea-count">0</span></h2></div>
+        <p class="ideas-hint">Save a day’s dinner as an idea, then shuffle it into another week.</p>
+      </div>
+      <div id="ideas-list" class="ideas-list"></div>
+    </section>
+    <footer><span class="footer-mark">✳</span><span>Good dinners start with a plan.</span><small>Saved on this device only</small></footer>
+  </main>
+  <template id="day-template">
+    <article class="day-card">
+      <div class="day-top"><div><p class="day-name"></p><p class="day-date"></p></div><span class="day-number"></span></div>
+      <label class="field-label">Dinner <span class="optional">main dish</span><input class="meal-input" type="text" placeholder="e.g. Pasta night" maxlength="80"></label>
+      <label class="field-label">Sides &amp; components <span class="optional">one per line</span><textarea class="sides-input" rows="3" placeholder="Warm sauce (separate pan)&#10;Ground beef (separate pan)"></textarea></label>
+      <div class="salad-block">
+        <label class="check-label"><input class="salad-check" type="checkbox"><span class="fake-check" aria-hidden="true"></span> Add a salad</label>
+        <div class="salad-options" hidden>
+          <label class="select-wrap"><span class="sr-only">Salad type</span><select class="salad-type"><option>Caesar</option><option>Garden</option></select></label>
+          <label class="select-wrap"><span class="sr-only">Salad dressing</span><select class="salad-dressing"><option>Olive Garden</option><option>Italian</option><option>Other</option></select></label>
+        </div>
+      </div>
+      <div class="card-actions"><button class="save-idea" type="button">＋ Save as meal idea</button><button class="clear-day" type="button" aria-label="Clear this day's dinner">Clear</button></div>
+    </article>
+  </template>
+  <noscript><p class="noscript">This planner needs JavaScript enabled to save and shuffle your dinners.</p></noscript>
+</body>
+</html>
