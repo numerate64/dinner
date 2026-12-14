@@ -12,7 +12,7 @@
       { id: 'scallopini-example', meal: 'Chicken scallopini', sides: 'Rice\nMashed potatoes\nSteamed mixed veggies', salad: true, saladType: 'Garden', dressing: 'Italian' }
     ],
     weeks: { '2026-12-14': [
-      { meal: 'Pasta night', sides: 'Warm tomato sauce\nGround beef\nGarlic bread', salad: true, saladType: 'Caesar', dressing: 'Olive Garden' },
+      { meal: 'Pasta', sides: 'Warm sauce (separate pan)\nGround beef (separate pan)', salad: true, saladType: 'Caesar', dressing: 'Olive Garden' },
       blankDay(), blankDay(), blankDay(), blankDay(), blankDay(), blankDay()
     ] }
   });
