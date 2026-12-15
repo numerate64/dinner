@@ -9,8 +9,40 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css?v=1">
   <script src="app.js?v=2" defer></script>
+  <style>
+    .support-banner {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 42px;
+      padding: 6px 1rem;
+      background: #172026;
+      color: #fff;
+      text-align: center;
+      font: 600 0.9rem/1.4 system-ui, sans-serif;
+    }
+    .support-banner a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 30px;
+      padding: 4px 12px;
+      border: 1px solid #ffde85;
+      border-radius: 999px;
+      background: #ffde85;
+      color: #172026;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
+    }
+    .support-banner a:hover { background: #fff; border-color: #fff; }
+    .support-banner a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+  </style>
 </head>
 <body>
+  <aside class="support-banner" aria-label="Support this project">
+    <a href="https://buymeacoffee.com/caliche" target="_blank" rel="noopener noreferrer">☕ Buy me a coffee</a>
+  </aside>
   <header class="topbar">
     <a class="brand" href="#top" aria-label="Supper Club home"><span class="brand-mark" aria-hidden="true">✳</span> supper club</a>
     <span class="save-status" id="save-status" role="status">Saved in this browser</span>
