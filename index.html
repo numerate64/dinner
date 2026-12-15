@@ -7,8 +7,8 @@
   <meta name="description" content="Plan a week of dinners, save meal ideas, and shuffle a fresh menu.">
   <title>Supper Club — your week, sorted</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=1">
-  <script src="app.js?v=2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script src="app.js?v=3" defer></script>
   <style>
     .support-banner {
       display: flex;
@@ -88,7 +88,8 @@
   <template id="day-template">
     <article class="day-card">
       <div class="day-top"><div><p class="day-name"></p><p class="day-date"></p></div><span class="day-number"></span></div>
-      <label class="field-label">Dinner <span class="optional">main dish</span><input class="meal-input" type="text" placeholder="e.g. Pasta night" maxlength="80"></label>
+      <label class="field-label">Plan type<select class="mode-select"><option value="home">Cook at home</option><option value="restaurant">Eat out</option><option value="takeout">Takeout</option></select></label>
+      <label class="field-label">Meal, restaurant, or order<input class="meal-input" type="text" placeholder="e.g. Pasta night or Thai takeout" maxlength="80"></label>
       <label class="field-label">Sides &amp; components <span class="optional">one per line</span><textarea class="sides-input" rows="3" placeholder="Warm sauce (separate pan)&#10;Ground beef (separate pan)"></textarea></label>
       <div class="salad-block">
         <label class="check-label"><input class="salad-check" type="checkbox"><span class="fake-check" aria-hidden="true"></span> Add a salad</label>
